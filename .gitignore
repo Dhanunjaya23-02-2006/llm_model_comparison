@@ -1,0 +1,6 @@
+.env
+.__pychache__/
+*.pyc
+data/metrics/*.csv
+data/comparision_reports/*.csv
+data/users.csv
